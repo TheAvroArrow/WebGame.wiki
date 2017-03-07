@@ -4,7 +4,7 @@ As a bored 11 year old, I need constant visual stimulation so that I don't fall 
 
 When the game starts up I want a UI So i can have options because games this age need to be expansive and choice based.
 
-When I Play the game I want an interactive interface so I can see attributes such as score or lives remaining.
+When I play the game I want an interactive interface so I can see attributes such as score or lives remaining.
 
 When___ I want to ____ So I can _______.
 
