@@ -1,4 +1,4 @@
-![]([![DSCF6605.jpg](https://s14.postimg.org/hgkjcwrbl/DSCF6605.jpg)](https://postimg.org/image/qbldnfg3x/))
+![Day 0](https://s14.postimg.org/hgkjcwrbl/DSCF6605)
 
 Here are the photos of planning day and scrums.
 
