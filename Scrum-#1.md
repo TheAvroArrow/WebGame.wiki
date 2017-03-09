@@ -1,0 +1,1 @@
+In the stand up meeting we planned out our first couple ideas for our basic game involving Justin's Darth Vader game. We talked about our goals in collision detection, gravity, platforms, sprites, audio, colours, mobs, endgame screen, and UI for the opening of the game.
