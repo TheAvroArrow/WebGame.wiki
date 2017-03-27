@@ -10,3 +10,7 @@ When I close the game I want to see the game have a visual closing sequence so I
 
 When___ I want to ____ So I can _______.
 
+As a player I want platforms so that I can jump to stuff.
+
+As a player I want gold so I can collect something.
+
