@@ -1,2 +1,3 @@
 -Improved quality of gravity (Rather than just pulling the character to the ground at a constant velocity, the character accelerates)
--Platform functional
+-Functional platform for game setting
+-Fixed flickering character![](https://postimg.org/image/j7e8qz3k9/)
