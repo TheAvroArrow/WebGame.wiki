@@ -1,0 +1,2 @@
+-Improved quality of gravity (Rather than just pulling the character to the ground at a constant velocity, the character accelerates)
+-Platform functional
