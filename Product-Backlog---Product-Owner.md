@@ -6,3 +6,4 @@
 6. Add some sort of coins
 6. Add in UI
 7. Add closing animation
+8. Start Animation
